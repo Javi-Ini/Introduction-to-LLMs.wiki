@@ -238,7 +238,7 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
 
 🚀 Next Workshop: 📚 LLM + RAG (AI-Powered Search)
 
-🔗 Additional Resources 📚
+## 🔗 Additional Resources 📚
 
 - [Project Jupyter Documentation](https://jupyter.org/documentation)
 - [Python Introduction](https://www.learnpython.org/)
